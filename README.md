@@ -132,6 +132,6 @@ MIT, see `LICENSE`.
 
 Public repository: https://github.com/krainox02/40312440132_22652290356_Barcode_Store_HW4
 
-The source ZIP, `tarik_ata_kilic_ata_turan_Assignment4.zip`, has the names of both team members in its file name and contains the same files as the repository. It excludes `build/`, `.dart_tool/`, IDE files and local SDK paths. Recreate it in `output/` with `python3 tools/package_submission.py`.
+The source ZIP, `ata_turan_tarik_ata_kilic_Assignment4.zip`, has the names of both team members in its file name and contains the same files as the repository. It excludes `build/`, `.dart_tool/`, IDE files and local SDK paths. Recreate it in `output/` with `python3 tools/package_submission.py`.
 
 Due **January 3, 2027, 23:59 (UTC+3)**.

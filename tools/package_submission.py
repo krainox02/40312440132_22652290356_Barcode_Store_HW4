@@ -3,7 +3,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-NAME = 'tarik_ata_kilic_ata_turan_Assignment4'
+NAME = 'ata_turan_tarik_ata_kilic_Assignment4'
 EXCLUDED_DIRS = {'.git', '.dart_tool', '.idea', 'build', 'output', 'tmp', '.gradle', '.kotlin', '__pycache__', 'ephemeral'}
 EXCLUDED_FILES = {'local.properties', '.flutter-plugins-dependencies', '.DS_Store', '.last_build_id'}
 
